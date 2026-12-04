@@ -1,0 +1,22 @@
+{
+  "schema_version": "4",
+  "content_version": "65",
+  "baseline": {
+    "url": "https://github.com/dmarin2000/farmamia-data/releases/download/baseline-894124ba9081/894124ba9081.db",
+    "sha256": "894124ba90814a4d0b648e111d8274f3914f30d1ea7525295bb0ca9f1d6724f1",
+    "size": 129687552
+  },
+  "overlay": {
+    "url": "https://dmarin2000.github.io/farmamia-data/overlays/overlay_65.sqlite",
+    "sha256": "bbeed15f0ee6ada27d13a459cbd58c68e7b8d45dbe645bee0e38b8de02a09995",
+    "size": 1175552,
+    "baseline_sha256": "894124ba90814a4d0b648e111d8274f3914f30d1ea7525295bb0ca9f1d6724f1"
+  },
+  "sources": {
+    "registro": "2026-12-04",
+    "dispo": "2026-12-04",
+    "classe_ah": "2026-12-04",
+    "pa": "2026-12-04"
+  },
+  "generated_at": "2026-12-04T06:41:26.598356+00:00"
+}
